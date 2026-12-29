@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+@import '@fontsource/nanum-pen-script/index.css';
+
+@font-face {
+  font-family: 'Pretendard Variable';
+  font-weight: 45 920;
+  font-display: swap;
+  src: url('pretendard/dist/web/variable/woff2/PretendardVariable.woff2') format('woff2-variations');
+}
+
+html,
+body {
+  background: transparent;
+  font-family: 'Pretendard Variable', 'Malgun Gothic', sans-serif;
+}
+
+button:focus-visible {
+  outline: 2px solid #5b6abf;
+  outline-offset: 1px;
+}
